@@ -1,0 +1,28 @@
+/dahua_camera:
+  ros__parameters:
+    # camera_info_url: package://rm_vision_bringup/config/dahua_camera_info.yaml
+    camera_name: dahua_camera
+    camera_info_url: package://rm_bringup/config/camera_info.yaml
+    acquisition_frame_rate: 100.0 #相机帧率
+
+    balance_ratio_blue: 1.5 #白平衡参数（RGB三通道增益比例）
+    balance_ratio_green: 1.0
+    balance_ratio_red: 1.5
+
+    #曝光时间
+    exposure_time: 6000.0 #4000.0
+    #增益
+    gain: 12.0 #2.00
+    
+    #分辨率
+    image_height: 1024
+    image_width: 1280
+
+    #图像偏移
+    offset_x: 0
+    offset_y: 0
+
+    #图像翻转
+    image_rotation: false
+    #通信质量
+    use_sensor_data_qos: true
